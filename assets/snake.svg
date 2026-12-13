@@ -19,7 +19,14 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 .seg { animation: patrol 46.0s linear infinite; }
 .head { fill: #5ef4ff; filter: drop-shadow(0 0 4px #5ef4ff); }
 .food { animation-duration: 46.0s; animation-timing-function: linear; animation-iteration-count: infinite; }
+@keyframes e298 { 0%, 79.19% { opacity: 1; } 79.49%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes e300 { 0%, 79.73% { opacity: 1; } 80.03%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes e307 { 0%, 81.62% { opacity: 1; } 81.92%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes e306 { 0%, 81.35% { opacity: 1; } 81.65%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes e305 { 0%, 81.08% { opacity: 1; } 81.38%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes e304 { 0%, 80.81% { opacity: 1; } 81.11%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes e303 { 0%, 80.54% { opacity: 1; } 80.84%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes e302 { 0%, 80.27% { opacity: 1; } 80.57%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes e301 { 0%, 80.00% { opacity: 1; } 80.30%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes e308 { 0%, 81.89% { opacity: 1; } 82.19%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes e309 { 0%, 82.16% { opacity: 1; } 82.46%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
@@ -40,13 +47,13 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 @keyframes e324 { 0%, 86.22% { opacity: 1; } 86.52%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes e325 { 0%, 86.49% { opacity: 1; } 86.79%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes e326 { 0%, 86.76% { opacity: 1; } 87.06%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
-@keyframes e327 { 0%, 87.03% { opacity: 1; } 87.33%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes e328 { 0%, 87.30% { opacity: 1; } 87.60%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes e335 { 0%, 89.19% { opacity: 1; } 89.49%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes e334 { 0%, 88.92% { opacity: 1; } 89.22%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes e333 { 0%, 88.65% { opacity: 1; } 88.95%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes e332 { 0%, 88.38% { opacity: 1; } 88.68%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes e331 { 0%, 88.11% { opacity: 1; } 88.41%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes e330 { 0%, 87.84% { opacity: 1; } 88.14%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes e329 { 0%, 87.57% { opacity: 1; } 87.87%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes e336 { 0%, 89.46% { opacity: 1; } 89.76%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes e337 { 0%, 89.73% { opacity: 1; } 90.03%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
@@ -62,14 +69,8 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 @keyframes e345 { 0%, 91.89% { opacity: 1; } 92.19%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes e344 { 0%, 91.62% { opacity: 1; } 91.92%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes e343 { 0%, 91.35% { opacity: 1; } 91.65%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
-@keyframes e350 { 0%, 93.24% { opacity: 1; } 93.54%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
-@keyframes e351 { 0%, 93.51% { opacity: 1; } 93.81%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
-@keyframes e352 { 0%, 93.78% { opacity: 1; } 94.08%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
-@keyframes e353 { 0%, 94.05% { opacity: 1; } 94.35%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
-@keyframes e354 { 0%, 94.32% { opacity: 1; } 94.62%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
-@keyframes e355 { 0%, 94.59% { opacity: 1; } 94.89%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
-@keyframes e356 { 0%, 94.86% { opacity: 1; } 95.16%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
-@keyframes e369 { 0%, 96.00% { opacity: 1; } 96.30%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes e358 { 0%, 95.41% { opacity: 1; } 95.71%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes e364 { 0%, 96.00% { opacity: 1; } 96.30%, 97.5% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes patrol {
 0.000% { transform: translate(38px, 46px); opacity: 0; }
 1.622% { transform: translate(38px, 136px); opacity: 1; }
@@ -552,42 +553,43 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 <rect x="803" y="121" width="11" height="11" rx="2.5" fill="#111a2b"/>
 <rect x="803" y="136" width="11" height="11" rx="2.5" fill="#111a2b"/>
 <rect x="818" y="46" width="11" height="11" rx="2.5" fill="#111a2b"/>
-<rect x="818" y="61" width="11" height="11" rx="2.5" fill="#111a2b"/>
-<rect x="818" y="76" width="11" height="11" rx="2.5" fill="#111a2b"/>
-<rect x="818" y="91" width="11" height="11" rx="2.5" fill="#111a2b"/>
-<rect x="818" y="106" width="11" height="11" rx="2.5" fill="#111a2b"/>
-<rect x="818" y="121" width="11" height="11" rx="2.5" fill="#111a2b"/>
-<rect x="818" y="136" width="11" height="11" rx="2.5" fill="#111a2b"/>
-<rect class="food" style="animation-name:e303" x="683" y="106" width="11" height="11" rx="2.5" fill="#0a6f7a"/>
-<rect class="food" style="animation-name:e301" x="683" y="136" width="11" height="11" rx="2.5" fill="#0a6f7a"/>
-<rect class="food" style="animation-name:e308" x="698" y="46" width="11" height="11" rx="2.5" fill="#12b5c4"/>
+<rect class="food" style="animation-name:e298" x="668" y="106" width="11" height="11" rx="2.5" fill="#0a6f7a"/>
+<rect class="food" style="animation-name:e300" x="668" y="136" width="11" height="11" rx="2.5" fill="#0a6f7a"/>
+<rect class="food" style="animation-name:e307" x="683" y="46" width="11" height="11" rx="2.5" fill="#12b5c4"/>
+<rect class="food" style="animation-name:e306" x="683" y="61" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
+<rect class="food" style="animation-name:e305" x="683" y="76" width="11" height="11" rx="2.5" fill="#0a6f7a"/>
+<rect class="food" style="animation-name:e304" x="683" y="91" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
+<rect class="food" style="animation-name:e303" x="683" y="106" width="11" height="11" rx="2.5" fill="#12b5c4"/>
+<rect class="food" style="animation-name:e302" x="683" y="121" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
+<rect class="food" style="animation-name:e301" x="683" y="136" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
+<rect class="food" style="animation-name:e308" x="698" y="46" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
 <rect class="food" style="animation-name:e309" x="698" y="61" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
-<rect class="food" style="animation-name:e310" x="698" y="76" width="11" height="11" rx="2.5" fill="#0a6f7a"/>
-<rect class="food" style="animation-name:e311" x="698" y="91" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
-<rect class="food" style="animation-name:e312" x="698" y="106" width="11" height="11" rx="2.5" fill="#12b5c4"/>
+<rect class="food" style="animation-name:e310" x="698" y="76" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
+<rect class="food" style="animation-name:e311" x="698" y="91" width="11" height="11" rx="2.5" fill="#0b3b46"/>
+<rect class="food" style="animation-name:e312" x="698" y="106" width="11" height="11" rx="2.5" fill="#0a6f7a"/>
 <rect class="food" style="animation-name:e313" x="698" y="121" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
-<rect class="food" style="animation-name:e314" x="698" y="136" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
+<rect class="food" style="animation-name:e314" x="698" y="136" width="11" height="11" rx="2.5" fill="#12b5c4"/>
 <rect class="food" style="animation-name:e321" x="713" y="46" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
 <rect class="food" style="animation-name:e320" x="713" y="61" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
-<rect class="food" style="animation-name:e319" x="713" y="76" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
-<rect class="food" style="animation-name:e318" x="713" y="91" width="11" height="11" rx="2.5" fill="#0b3b46"/>
-<rect class="food" style="animation-name:e317" x="713" y="106" width="11" height="11" rx="2.5" fill="#0a6f7a"/>
+<rect class="food" style="animation-name:e319" x="713" y="76" width="11" height="11" rx="2.5" fill="#12b5c4"/>
+<rect class="food" style="animation-name:e318" x="713" y="91" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
+<rect class="food" style="animation-name:e317" x="713" y="106" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
 <rect class="food" style="animation-name:e316" x="713" y="121" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
-<rect class="food" style="animation-name:e315" x="713" y="136" width="11" height="11" rx="2.5" fill="#12b5c4"/>
+<rect class="food" style="animation-name:e315" x="713" y="136" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
 <rect class="food" style="animation-name:e322" x="728" y="46" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
 <rect class="food" style="animation-name:e323" x="728" y="61" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
-<rect class="food" style="animation-name:e324" x="728" y="76" width="11" height="11" rx="2.5" fill="#12b5c4"/>
+<rect class="food" style="animation-name:e324" x="728" y="76" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
 <rect class="food" style="animation-name:e325" x="728" y="91" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
 <rect class="food" style="animation-name:e326" x="728" y="106" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
-<rect class="food" style="animation-name:e327" x="728" y="121" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
 <rect class="food" style="animation-name:e328" x="728" y="136" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
-<rect class="food" style="animation-name:e335" x="743" y="46" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
+<rect class="food" style="animation-name:e335" x="743" y="46" width="11" height="11" rx="2.5" fill="#12b5c4"/>
 <rect class="food" style="animation-name:e334" x="743" y="61" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
 <rect class="food" style="animation-name:e333" x="743" y="76" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
 <rect class="food" style="animation-name:e332" x="743" y="91" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
 <rect class="food" style="animation-name:e331" x="743" y="106" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
+<rect class="food" style="animation-name:e330" x="743" y="121" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
 <rect class="food" style="animation-name:e329" x="743" y="136" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
-<rect class="food" style="animation-name:e336" x="758" y="46" width="11" height="11" rx="2.5" fill="#12b5c4"/>
+<rect class="food" style="animation-name:e336" x="758" y="46" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
 <rect class="food" style="animation-name:e337" x="758" y="61" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
 <rect class="food" style="animation-name:e338" x="758" y="76" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
 <rect class="food" style="animation-name:e339" x="758" y="91" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
@@ -598,22 +600,16 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 <rect class="food" style="animation-name:e348" x="773" y="61" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
 <rect class="food" style="animation-name:e347" x="773" y="76" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
 <rect class="food" style="animation-name:e346" x="773" y="91" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
-<rect class="food" style="animation-name:e345" x="773" y="106" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
-<rect class="food" style="animation-name:e344" x="773" y="121" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
-<rect class="food" style="animation-name:e343" x="773" y="136" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
-<rect class="food" style="animation-name:e350" x="788" y="46" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
-<rect class="food" style="animation-name:e351" x="788" y="61" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
-<rect class="food" style="animation-name:e352" x="788" y="76" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
-<rect class="food" style="animation-name:e353" x="788" y="91" width="11" height="11" rx="2.5" fill="#5ef4ff"/>
-<rect class="food" style="animation-name:e354" x="788" y="106" width="11" height="11" rx="2.5" fill="#12b5c4"/>
-<rect class="food" style="animation-name:e355" x="788" y="121" width="11" height="11" rx="2.5" fill="#0b3b46"/>
-<rect class="food" style="animation-name:e356" x="788" y="136" width="11" height="11" rx="2.5" fill="#0b3b46"/>
-<rect class="food" style="animation-name:e369" x="818" y="121" width="11" height="11" rx="2.5" fill="#12b5c4"/>
+<rect class="food" style="animation-name:e345" x="773" y="106" width="11" height="11" rx="2.5" fill="#12b5c4"/>
+<rect class="food" style="animation-name:e344" x="773" y="121" width="11" height="11" rx="2.5" fill="#0b3b46"/>
+<rect class="food" style="animation-name:e343" x="773" y="136" width="11" height="11" rx="2.5" fill="#0b3b46"/>
+<rect class="food" style="animation-name:e358" x="803" y="121" width="11" height="11" rx="2.5" fill="#12b5c4"/>
+<rect class="food" style="animation-name:e364" x="818" y="46" width="11" height="11" rx="2.5" fill="#12b5c4"/>
 <rect class="seg" style="animation-delay:-0.124s" width="11" height="11" rx="2.5" fill="#1f6690"/>
 <rect class="seg" style="animation-delay:-0.249s" width="11" height="11" rx="2.5" fill="#2782b3"/>
 <rect class="seg" style="animation-delay:-0.373s" width="11" height="11" rx="2.5" fill="#2f9fd6"/>
 <rect class="seg" style="animation-delay:-0.497s" width="11" height="11" rx="2.5" fill="#38bdf8"/>
 <rect class="seg head" style="animation-delay:-0.622s" width="11" height="11" rx="3"/>
 <text x="20" y="174" class="stat" xml:space="preserve"><tspan class="num">27d</tspan> best streak   <tspan class="num">212</tspan> peak commits / day</text>
-<text x="830" y="174" text-anchor="end" class="lbl">synced 2026-12-12 UTC</text>
+<text x="830" y="174" text-anchor="end" class="lbl">synced 2026-12-13 UTC</text>
 </svg>
