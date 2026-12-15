@@ -517,9 +517,10 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 <g class="col" style="animation-delay:832ms">
 <rect x="818" y="62" width="11" height="11" rx="2.5" fill="#12b5c4"><title>2026-12-13: 7 commits</title></rect>
 <rect x="818" y="77" width="11" height="11" rx="2.5" fill="#111a2b"><title>2026-12-14: 0 commits</title></rect>
+<rect x="818" y="92" width="11" height="11" rx="2.5" fill="#111a2b"><title>2026-12-15: 0 commits</title></rect>
 </g>
-<rect class="ring" x="818" y="77" width="11" height="11" rx="2.5"/>
-<text x="20" y="191" class="stat" xml:space="preserve"><tspan class="num">2017</tspan> commits   <tspan class="num">52</tspan> active days   <tspan class="num">1d</tspan> streak</text>
+<rect class="ring" x="818" y="92" width="11" height="11" rx="2.5"/>
+<text x="20" y="191" class="stat" xml:space="preserve"><tspan class="num">2017</tspan> commits   <tspan class="num">52</tspan> active days   <tspan class="num">0d</tspan> streak</text>
 <text x="720" y="191" text-anchor="end" class="lbl">Less</text>
 <rect x="728" y="182" width="11" height="11" rx="2.5" fill="#111a2b"/>
 <rect x="742" y="182" width="11" height="11" rx="2.5" fill="#0b3b46"/>
